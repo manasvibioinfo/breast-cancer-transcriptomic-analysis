@@ -1,0 +1,2 @@
+dataset,counts_file,metadata_file,condition_reference,condition_test,design_type,pair_column,min_samples
+GSE233242,data/raw/GSE233242_counts_gene_level.tsv.gz,data/metadata/GSE233242_metadata.csv,normal,tumour,paired,pair_id,3

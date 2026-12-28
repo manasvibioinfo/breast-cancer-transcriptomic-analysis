@@ -1,0 +1,4 @@
+dataset,counts_file,metadata_file,condition_reference,condition_test,design_type,pair_column,min_samples
+GSE139274,data/raw/GSE139274_counts.tsv,data/metadata/GSE139274_metadata.csv,adjacent,tumour,paired,patient_id,4
+GSE233242,data/raw/GSE233242_counts.tsv,data/metadata/GSE233242_metadata.csv,normal,tumour,paired,pair_id,3
+GSE243375,data/raw/GSE243375_counts.tsv,data/metadata/GSE243375_metadata.csv,pre_treatment,residual,unpaired,,4

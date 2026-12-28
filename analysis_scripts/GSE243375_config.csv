@@ -1,0 +1,2 @@
+dataset,counts_file,metadata_file,condition_reference,condition_test,design_type,pair_column,min_samples
+GSE243375,data/raw/GSE243375_counts_gene_level.tsv.gz,data/metadata/GSE243375_metadata.csv,pre_treatment,residual,unpaired,,4

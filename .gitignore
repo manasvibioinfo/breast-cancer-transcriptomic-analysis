@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.DS_Store
+Thumbs.db
+*.bam
+*.sam
+*.fastq
+*.fastq.gz
+*.tmp
+*.log

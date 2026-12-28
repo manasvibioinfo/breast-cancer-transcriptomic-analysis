@@ -1,0 +1,9 @@
+sample_id,condition,patient_id
+GSM4135913,adjacent,5
+GSM4135914,adjacent,9
+GSM4135915,adjacent,11
+GSM4135916,adjacent,15
+GSM4135917,tumour,5
+GSM4135918,tumour,9
+GSM4135919,tumour,11
+GSM4135920,tumour,15
