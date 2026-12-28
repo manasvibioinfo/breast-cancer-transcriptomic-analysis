@@ -28,11 +28,19 @@ The dissertation describes Ensembl ID cleanup and annotation, low-count filterin
 
 ## Current repository contents and reproducibility status
 
-This repository contains:
-- newly prepared R scripts for DESeq2, Ensembl annotation, volcano plots, PCA, heatmaps, and three-way DEG intersection;
-- selected figures extracted from the supplied dissertation report;
-- the supplied shared-gene workbook and Cytoscape/STRING outputs;
-- a public-safe project summary and slide deck.
+This repository preserves the existing outputs and supporting files from the completed dissertation.
+
+It contains:
+
+- Supplied count matrices for all three GEO datasets.
+- Sample metadata and dataset-specific sample audits.
+- R scripts documenting the DESeq2 workflow, Ensembl annotation, volcano plots, PCA, heatmaps and DEG intersection.
+- Selected figures extracted from the original dissertation report.
+- Shared-gene workbooks and STRING/Cytoscape network outputs.
+- Hub-gene MCC rankings.
+- A public-safe project summary and presentation.
+
+**Reproducibility status:** The original analysis scripts were not available. The included R scripts are documented reimplementations of the reported methods and have not been executed to regenerate the dissertation results. The provenance and suitability of the supplied count matrices, particularly for DESeq2 input, require confirmation. See `docs/EXISTING_WORK_AND_LIMITATIONS.md` for details.
 
 **Not yet fully reproducible:** original raw count matrices and complete sample metadata were not included in the supplied files. The R scripts are a documented reimplementation of the dissertation methods, not the original analysis scripts, and have not been executed against the source matrices. They generate new result tables and plots when correctly formatted inputs are supplied.
 
